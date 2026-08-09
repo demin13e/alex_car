@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АвтоЭксперт | Выездная диагностика и автоподбор в Москве</title>
+    <meta name="description" content="Выездная эндоскопия двигателя, диагностика авто перед покупкой, автоподбор в Москве. 10 лет опыта, образование МАДИ.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">АвтоЭксперт</div>
+        <button class="burger" id="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="nav">
+            <a href="#about">Обо мне</a>
+            <a href="#services">Услуги</a>
+            <a href="#autopodbor">Автоподбор</a>
+            <a href="#price">Прайс</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contacts">Контакты</a>
+            <a class="call-btn mobile-only" href="tel:+79167400004">Позвонить</a>
+        </nav>
+        <a class="call-btn desktop-only" href="tel:+79167400004">Позвонить</a>
+    </div>
+</header>
+
+<section id="about" class="about">
+    <div class="container about-content">
+        <div class="about-image">
+            <img src="images/about.jpg" alt="Александр — автоэксперт">
+        </div>
+        <div class="about-text">
+            <h2>Здравствуйте!</h2>
+            <h3>Меня зовут Александр.</h3>
+            <p>10 лет работаю в автоподборе и диагностике. Имею профильное образование МАДИ и знаю автомобили изнутри.</p>
+            <p>Не просто «смотрю эндоскопом», а даю полноценное техническое заключение. Проверил сотни автомобилей — от бюджетных седанов до премиальных кроссоверов.</p>
+            <p>Работаю по Москве и ближайшему Подмосковью. Выезжаю ежедневно с 8:00 до 20:00.</p>
+        </div>
+    </div>
+</section>
+
+<section class="hero" id="services">
+    <div class="container">
+        <div class="hero-top">
+            <span class="badge">⭐ 10 лет опыта · Образование МАДИ · Выезд по Москве</span>
+            <h1>Выберите услугу</h1>
+            <p class="hero-sub">Профессиональная диагностика и автоподбор с выездом к продавцу</p>
+        </div>
+
+        <div class="hero-services">
+            <div class="hero-service-card" data-modal="modal-diagnostic">
+                <div class="service-icon">🔍</div>
+                <h2>Диагностика авто</h2>
+                <p>Эндоскопия двигателя и катализатора, полный осмотр перед покупкой, проверка номеров и маркировок. Выезд к продавцу в день обращения.</p>
+                <ul class="service-tags">
+                    <li>🛡️ Катализатор</li>
+                    <li>🔍 Осмотр перед покупкой</li>
+                    <li>📋 Проверка VIN</li>
+                </ul>
+                <span class="service-link">Подробнее →</span>
+            </div>
+
+            <div class="hero-service-card" data-modal="modal-autopodbor">
+                <div class="service-icon">🚗</div>
+                <h2>Автоподбор «под ключ»</h2>
+                <p>Поиск, проверка по 21 пункту, торг с продавцом, помощь в оформлении. Вы получаете проверенный автомобиль и полный отчёт.</p>
+                <ul class="service-tags">
+                    <li>🔍 21 пункт проверки</li>
+                    <li>📸 Фотоотчёт</li>
+                    <li>📄 Сопровождение сделки</li>
+                </ul>
+                <span class="service-link">Подробнее →</span>
+            </div>
+        </div>
+
+        <div class="hero-quick">
+            <a href="#price" class="quick-link">💰 Смотреть цены</a>
+            <a href="#contacts" class="quick-link">📞 Записаться</a>
+        </div>
+    </div>
+</section>
+
+<div class="modal" id="modal-diagnostic">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-header">
+            <span class="modal-icon">🔬</span>
+            <h2>Диагностика авто</h2>
+            <p>Профессиональная выездная проверка с дилерским оборудованием</p>
+        </div>
+        <div class="modal-body">
+            <div class="modal-section">
+                <h3>🔬 Эндоскопия двигателя</h3>
+                <p>Осмотр цилиндров, поршней, клапанов эндоскопом с поворотной камерой высокого разрешения. Возможна видео- и фотосъёмка. Заключение составляю по технической документации МАДИ.</p>
+                <p class="modal-price">от 6 000 ₽ <span>(4-цил. бензин, выкручивание свечей включено)</span></p>
+            </div>
+            <div class="modal-section">
+                <h3>🛡️ Проверка катализатора</h3>
+                <p>Диагностика состояния катализатора без разбора. Для корейских авто рекомендую проверку каждые 30 000 км — это спасёт от последствий разрушения.</p>
+                <p class="modal-price">от 3 000 ₽</p>
+            </div>
+            <div class="modal-section">
+                <h3>🔍 Диагностика перед покупкой</h3>
+                <p>Полный осмотр авто с пробегом: кузов, ДВС, ходовая, электрика, компьютерная диагностика. Подробный фотоотчёт и заключение.</p>
+                <p class="modal-price">от 6 000 ₽ <span>~1,5 часа</span></p>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <div class="modal-price-big">от 3 000 ₽ <span>в зависимости от объёма работ</span></div>
+            <a href="#contacts" class="modal-cta primary">Записаться на диагностику</a>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="modal-autopodbor">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-header">
+            <span class="modal-icon">🚗</span>
+            <h2>Автоподбор «под ключ»</h2>
+            <p>Поиск, проверка по 21 пункту, торг и оформление — вы получаете проверенный автомобиль</p>
+        </div>
+        <div class="modal-body">
+            <div class="modal-section">
+                <h3>✅ 21 пункт проверки</h3>
+                <div class="modal-brands">
+                    <div class="checklist-grid">
+                        <div class="check-item"><span>1</span> Кузов: окрас, ДТП, коррозия</div>
+                        <div class="check-item"><span>2</span> Лобовое стекло и оптика</div>
+                        <div class="check-item"><span>3</span> Двигатель: запуск, шумы, утечки</div>
+                        <div class="check-item"><span>4</span> Масло: уровень, состояние, подтёки</div>
+                        <div class="check-item"><span>5</span> Охлаждение: антифриз, подтёки</div>
+                        <div class="check-item"><span>6</span> АКПП/МКПП: переключение, запах</div>
+                        <div class="check-item"><span>7</span> Сцепление и привод</div>
+                        <div class="check-item"><span>8</span> Рулевое: люфт, усилитель</div>
+                        <div class="check-item"><span>9</span> Тормоза: диски, колодки, эффективность</div>
+                        <div class="check-item"><span>10</span> Подвеска: амортизаторы, сайлентблоки</div>
+                        <div class="check-item"><span>11</span> Неисправности электрооборудования</div>
+                        <div class="check-item"><span>12</span> Кондиционер: работоспособность</div>
+                        <div class="check-item"><span>13</span> Системы безопасности: подушки, ремни</div>
+                        <div class="check-item"><span>14</span> Тест-драйв: признаки неисправностей</div>
+                        <div class="check-item"><span>15</span> Состояние салона: износ, запахи, повреждения</div>
+                        <div class="check-item"><span>16</span> Маркировки кузова, рамы, двигателя, VIN</div>
+                        <div class="check-item"><span>17</span> Осмотр на подъёмнике: днище, подвеска</div>
+                        <div class="check-item"><span>18</span> Оценка стоимости с учётом состояния</div>
+                        <div class="check-item"><span>19</span> Дополнительное оборудование</div>
+                        <div class="check-item"><span>20</span> Рекомендации по ремонту и обслуживанию</div>
+                        <div class="check-item"><span>21</span> Заключение: целесообразность покупки</div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-section">
+                <h3>📦 Что вы получаете</h3>
+                <div class="result-cards-modal">
+                    <div class="result-card-modal">
+                        <div class="r-icon">📸</div>
+                        <div>
+                            <h4>Подробный фотоотчёт</h4>
+                            <p>Каждый дефект и узел на фото с пояснениями</p>
+                        </div>
+                    </div>
+                    <div class="result-card-modal">
+                        <div class="r-icon">🎥</div>
+                        <div>
+                            <h4>Видеообзор</h4>
+                            <p>По желанию — полный видеоотчёт с осмотра</p>
+                        </div>
+                    </div>
+                    <div class="result-card-modal">
+                        <div class="r-icon">📄</div>
+                        <div>
+                            <h4>Текстовое заключение</h4>
+                            <p>Развёрнутое описание состояния по всем 21 пунктам</p>
+                        </div>
+                    </div>
+                    <div class="result-card-modal">
+                        <div class="r-icon">💬</div>
+                        <div>
+                            <h4>Личные рекомендации</h4>
+                            <p>Стоит ли покупать, что ремонтировать, на что обратить внимание</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <div class="modal-price-big">от 30 000 ₽ <span>Выезд за МКАД и подъёмник оплачиваются отдельно</span></div>
+            <a href="#contacts" class="modal-cta primary">Заказать автоподбор</a>
+        </div>
+    </div>
+</div>
+
+<section id="autopodbor" class="autopodbor">
+    <div class="container">
+        <div class="autopodbor-header">
+            <span class="badge">Популярная услуга</span>
+            <h2>Автоподбор «под ключ»</h2>
+            <p class="autopodbor-lead">Поиск, проверка, торг и оформление — вы получаете проверенный автомобиль и полный отчёт.</p>
+        </div>
+        <div class="autopodbor-grid">
+            <div class="autopodbor-checklist">
+                <h3>21 пункт проверки</h3>
+                <ul>
+                    <li><span class="check-num">1</span> Кузов: окрас, следы ДТП, коррозия</li>
+                    <li><span class="check-num">2</span> Лобовое стекло и оптика</li>
+                    <li><span class="check-num">3</span> Двигатель: запуск, шумы, утечки</li>
+                    <li><span class="check-num">4</span> Масло: уровень, состояние, подтёки</li>
+                    <li><span class="check-num">5</span> Охлаждение: антифриз, подтёки</li>
+                    <li><span class="check-num">6</span> АКПП/МКПП: переключение, запах масла</li>
+                    <li><span class="check-num">7</span> Сцепление и привод (для МКПП)</li>
+                    <li><span class="check-num">8</span> Рулевое управление: люфт, усилитель</li>
+                    <li><span class="check-num">9</span> Тормоза: диски, колодки, эффективность</li>
+                    <li><span class="check-num">10</span> Подвеска: амортизаторы, сайлентблоки</li>
+                    <li><span class="check-num">11</span> Неисправности электрооборудования</li>
+                    <li><span class="check-num">12</span> Кондиционер: работоспособность</li>
+                    <li><span class="check-num">13</span> Системы безопасности: подушки, ремни</li>
+                    <li><span class="check-num">14</span> Тест-драйв: признаки неисправностей</li>
+                    <li><span class="check-num">15</span> Состояние салона: износ, запахи, повреждения</li>
+                    <li><span class="check-num">16</span> Маркировки кузова, рамы, двигателя, VIN</li>
+                    <li><span class="check-num">17</span> Осмотр на подъёмнике: днище, подвеска</li>
+                    <li><span class="check-num">18</span> Оценка стоимости с учётом состояния</li>
+                    <li><span class="check-num">19</span> Дополнительное оборудование</li>
+                    <li><span class="check-num">20</span> Рекомендации по ремонту и обслуживанию</li>
+                    <li><span class="check-num">21</span> Заключение: целесообразность покупки</li>
+                </ul>
+            </div>
+            <div class="autopodbor-result">
+                <h3>Что вы получаете</h3>
+                <div class="result-cards">
+                    <div class="result-card">
+                        <div class="result-icon">📸</div>
+                        <div>
+                            <h4>Подробный фотоотчёт</h4>
+                            <p>Каждый дефект и узел на фото с пояснениями</p>
+                        </div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-icon">🎥</div>
+                        <div>
+                            <h4>Видеообзор</h4>
+                            <p>По желанию — полный видеоотчёт с осмотра</p>
+                        </div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-icon">📄</div>
+                        <div>
+                            <h4>Текстовое заключение</h4>
+                            <p>Развёрнутое описание состояния по всем 21 пунктам</p>
+                        </div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-icon">💬</div>
+                        <div>
+                            <h4>Личные рекомендации</h4>
+                            <p>Стоит ли покупать, что ремонтировать, на что обратить внимание</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="autopodbor-cta">
+                    <a href="#contacts" class="primary">Заказать автоподбор</a>
+                    <p class="cta-note">Стоимость от 30 000 ₽. Выезд за МКАД и подъёмник оплачиваются отдельно.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="steps">
+    <div class="container">
+        <h2>Как проходит работа</h2>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Заявка</h3>
+                <p>Звоните или пишите, согласовываем время и место осмотра.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Выезд</h3>
+                <p>Приезжаю к продавцу в удобное время. Работаю ежедневно с 8:00 до 20:00.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Диагностика</h3>
+                <p>Провожу полный осмотр с профессиональным оборудованием. Фото и видео фиксация.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Отчёт</h3>
+                <p>Вы получаете подробный заключение с рекомендациями. Оплата только после работы.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="price" class="price">
+    <div class="container">
+        <h2>Прайс-лист</h2>
+        <div class="price-grid">
+            <div class="price-card">
+                <h3>Эндоскопия 4-цил. бензин</h3>
+                <div class="price-value">от 6 000 ₽</div>
+                <p>Выкручивание свечей, снятие катушек, осмотр камерой, фото/видео, заключение.</p>
+            </div>
+            <div class="price-card">
+                <h3>Эндоскопия катализатора</h3>
+                <div class="price-value">от 3 000 ₽</div>
+                <p>Проверка состояния катализатора без разбора. Рекомендации по обслуживанию.</p>
+            </div>
+            <div class="price-card">
+                <h3>Диагностика перед покупкой</h3>
+                <div class="price-value">от 6 000 ₽</div>
+                <p>21 пункт проверки, фотоотчёт, тест-драйв, компьютерная диагностика. ~1,5 часа.</p>
+            </div>
+            <div class="price-card price-card-highlight">
+                <div class="price-badge">Популярное</div>
+                <h3>Автоподбор «под ключ»</h3>
+                <div class="price-value">от 30 000 ₽</div>
+                <p>Поиск, проверка, торг, оформление. Гарантия юридической чистоты.</p>
+            </div>
+            <div class="price-card">
+                <h3>Помощь в оформлении</h3>
+                <div class="price-value">от 4 000 ₽</div>
+                <p>Проверка документов, сопровождение сделки, постановка на учёт.</p>
+            </div>
+            <div class="price-card">
+                <h3>Дополнительно</h3>
+                <div class="price-value">по дог.</div>
+                <p>Выезд за МКАД, разбор агрегатов, использование подъёмника в сервисе.</p>
+            </div>
+        </div>
+        <p class="price-note">* Цена эндоскопии указана за 4-цилиндровый бензиновый двигатель. Дополнительный разбор и удалённость от МКАД оплачиваются отдельно.</p>
+    </div>
+</section>
+
+<section class="advantages">
+    <div class="container">
+        <h2>Почему обращаются ко мне</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>🎓 Профильное образование</h3>
+                <p>Диплом МАДИ. Заключение составляю по технической документации, а не «на глаз».</p>
+            </div>
+            <div class="card">
+                <h3>🔧 Дилерское оборудование</h3>
+                <p>Использую профессиональные сканеры и эндоскоп с поворотной камерой высокого разрешения.</p>
+            </div>
+            <div class="card">
+                <h3>📹 Фото и видео отчёт</h3>
+                <p>Вы получаете наглядные материалы с осмотра — всё прозрачно и доказуемо.</p>
+            </div>
+            <div class="card">
+                <h3>💰 Оплата после работы</h3>
+                <p>Если не выявил причину — не беру деньги. Проверено отзывами клиентов.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery">
+    <div class="container">
+        <h2>Примеры работ</h2>
+        <div class="gallery-grid">
+            <img src="images/work1.jpg" alt="Эндоскопия двигателя">
+            <img src="images/work2.jpg" alt="Проверка катализатора">
+            <img src="images/work3.jpg" alt="Диагностика на выезде">
+        </div>
+    </div>
+</section>
+
+<section id="reviews" class="reviews">
+    <div class="container">
+        <h2>Отзывы клиентов</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Спасибо большое Александру! Приехал, перепробовал всё что можно и подключал ОБД, но причину не смогли найти к сожалению. За услугу и потраченное время ничего не взял. Сказать что я удивлён — ничего не сказать, спасибо тебе ещё раз 🤝</p>
+                <strong>— Хамраев Юрий, Авито</strong>
+            </div>
+            <div class="card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Быстро, профессионально, видно опыт, максимум информации. Приятно иметь дело с профессионалом. Спасибо.</p>
+                <strong>— Федя, Авито</strong>
+            </div>
+            <div class="card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Был выезд на эндоскопию катализатора. По времени как договорились. По работе всё посмотрели. Быстро, аккуратно. Инструмент с собой. Грамотный специалист.</p>
+                <strong>— Виталий, Авито</strong>
+            </div>
+            <div class="card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Результатом выездной диагностики доволен, Александр приехал на осмотр в назначенное время, показал глубокие знания особенностей проверяемого авто, использовал дилерское оборудование.</p>
+                <strong>— Изя, Авито</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacts" class="contacts">
+    <div class="container">
+        <h2>Связаться со мной</h2>
+        <p>Звоните или пишите — отвечу на все вопросы и назначу осмотр в удобное время.</p>
+        <div class="contact-info">
+            <p>📍 Москва, Ярославское ш., 146к1</p>
+            <p>🕐 Ежедневно с 8:00 до 20:00</p>
+        </div>
+        <div class="contact-buttons">
+            <a class="primary" href="tel:+79167400004">📞 Позвонить</a>
+          <a class="secondary" href="https://t.me/demin_aleksandr_1" target="_blank">
+        ✈️ Telegram
+    </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">© 2026 АвтоЭксперт · Выездная диагностика в Москве</div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
